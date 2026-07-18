@@ -1,7 +1,7 @@
 
 
 
-# Fedora Keyboard Backlight Fix (Wayland/GNOME 49)
+# Keyboard Backlight Fix (Wayland/GNOME 49)
 
 ![Fedora](https://img.shields.io/badge/Fedora-43-blue?logo=fedora) ![GNOME](https://img.shields.io/badge/GNOME-49-green?logo=gnome) ![Wayland](https://img.shields.io/badge/Display-Wayland-orange)
 
